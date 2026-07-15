@@ -1,0 +1,38 @@
+# External reference repositories (clone separately; used only as an oracle)
+/CUTEst/
+/SIFDecode/
+/mastsif/
+
+# Generated / build artifacts
+/gen/generated/
+/gen/decoded_all/
+/gen/coverage/
+poc/problems/*_gen.c
+*.o
+*.a
+*.mod
+builddir/
+build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Decoded CUTEst artifacts that may appear at the repo root during testing
+OUTSDIF.d
+ELFUN.f
+GROUP.f
+RANGE.f
+AUTOMAT.d
+*.SIF
+
+# Compiled POC driver binaries
+poc/hs3
+poc/hs11
+poc/*.dSYM/
+
+# Editor / OS
+.DS_Store
+*.swp
